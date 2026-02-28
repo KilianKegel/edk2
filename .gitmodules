@@ -35,3 +35,6 @@
 [submodule "SecurityPkg/DeviceSecurity/SpdmLib/libspdm"]
 	path = SecurityPkg/DeviceSecurity/SpdmLib/libspdm
 	url = https://github.com/DMTF/libspdm.git
+[submodule "BaseTools\\Source\\C\\BrotliCompress\\brotli"]
+	path = BaseTools\\Source\\C\\BrotliCompress\\brotli
+	url = https://github.com/KilianKegel/brotli
